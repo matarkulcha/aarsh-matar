@@ -1,6 +1,6 @@
  <div align="center">
 
-# AARSH MATAR
+# AARSH RAJ SINGH
 
 ### Computer Science Student | Developer | Builder
 
